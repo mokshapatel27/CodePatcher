@@ -1,0 +1,6 @@
+# Extra packages for training / threshold scripts (on top of server/requirements.txt)
+torch>=2.6
+transformers>=5.17
+pandas>=2.3
+numpy>=2.2
+scikit-learn>=1.7

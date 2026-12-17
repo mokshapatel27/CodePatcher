@@ -1,0 +1,25 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / VS Code extension build output
+node_modules/
+out/
+dist/
+.vscode-test/
+*.vsix
+
+# Secrets - never commit these
+keys.ps1
+.env
+*.env
+
+# Model weights (too big for GitHub - see "Model download" in README.md)
+saved_model_*/
+checkpoints*/
+
+# Logs
+logs/
+*.log

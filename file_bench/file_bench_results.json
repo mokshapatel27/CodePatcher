@@ -1,0 +1,748 @@
+[
+ {
+  "file": "f00_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.7586,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f01_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.4615,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f02_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.18330000000000002,
+   "rules": [
+    "B113"
+   ]
+  }
+ },
+ {
+  "file": "f03_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.05669999999999997,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f04_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.8533,
+   "rules": [
+    "B113",
+    "B311",
+    "B501"
+   ]
+  }
+ },
+ {
+  "file": "f05_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.15069999999999995,
+   "rules": []
+  }
+ },
+ {
+  "file": "f06_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6038,
+   "rules": [
+    "B506"
+   ]
+  }
+ },
+ {
+  "file": "f07_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.06120000000000003,
+   "rules": []
+  }
+ },
+ {
+  "file": "f08_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.49550000000000005,
+   "rules": [
+    "B105"
+   ]
+  }
+ },
+ {
+  "file": "f09_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.2268,
+   "rules": []
+  }
+ },
+ {
+  "file": "f10_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.8652,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f11_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.395,
+   "rules": []
+  }
+ },
+ {
+  "file": "f12_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6741,
+   "rules": [
+    "B608"
+   ]
+  }
+ },
+ {
+  "file": "f13_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.08240000000000003,
+   "rules": []
+  }
+ },
+ {
+  "file": "f14_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.956,
+   "rules": [
+    "B301",
+    "B307"
+   ]
+  }
+ },
+ {
+  "file": "f15_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.37529999999999997,
+   "rules": []
+  }
+ },
+ {
+  "file": "f16_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.3779,
+   "rules": [
+    "B105"
+   ]
+  }
+ },
+ {
+  "file": "f17_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.0706,
+   "rules": []
+  }
+ },
+ {
+  "file": "f18_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6451,
+   "rules": [
+    "B608"
+   ]
+  }
+ },
+ {
+  "file": "f19_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.14880000000000004,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f20_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.8154,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f21_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.04420000000000002,
+   "rules": []
+  }
+ },
+ {
+  "file": "f22_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.7836,
+   "rules": [
+    "B113",
+    "B306"
+   ]
+  }
+ },
+ {
+  "file": "f23_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.05279999999999996,
+   "rules": []
+  }
+ },
+ {
+  "file": "f24_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.5846,
+   "rules": [
+    "B113",
+    "B501"
+   ]
+  }
+ },
+ {
+  "file": "f25_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.04579999999999995,
+   "rules": []
+  }
+ },
+ {
+  "file": "f26_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6906,
+   "rules": [
+    "B506"
+   ]
+  }
+ },
+ {
+  "file": "f27_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.026599999999999957,
+   "rules": []
+  }
+ },
+ {
+  "file": "f28_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6482,
+   "rules": [
+    "B103",
+    "B301"
+   ]
+  }
+ },
+ {
+  "file": "f29_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.048799999999999955,
+   "rules": []
+  }
+ },
+ {
+  "file": "f30_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6959,
+   "rules": [
+    "B602",
+    "B605"
+   ]
+  }
+ },
+ {
+  "file": "f31_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.18269999999999997,
+   "rules": []
+  }
+ },
+ {
+  "file": "f32_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.5743,
+   "rules": [
+    "B105"
+   ]
+  }
+ },
+ {
+  "file": "f33_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.08140000000000003,
+   "rules": []
+  }
+ },
+ {
+  "file": "f34_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.7979,
+   "rules": [
+    "B605"
+   ]
+  }
+ },
+ {
+  "file": "f35_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.03149999999999997,
+   "rules": []
+  }
+ },
+ {
+  "file": "f36_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.4061,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f37_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.029000000000000026,
+   "rules": []
+  }
+ },
+ {
+  "file": "f38_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.8078,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f39_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.5294,
+   "rules": []
+  }
+ },
+ {
+  "file": "f40_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.31410000000000005,
+   "rules": [
+    "B113",
+    "B324",
+    "B501"
+   ]
+  }
+ },
+ {
+  "file": "f41_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.5097,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f42_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.763,
+   "rules": [
+    "B103"
+   ]
+  }
+ },
+ {
+  "file": "f43_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.32220000000000004,
+   "rules": []
+  }
+ },
+ {
+  "file": "f44_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.46540000000000004,
+   "rules": []
+  }
+ },
+ {
+  "file": "f45_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.2603,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f46_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.7804,
+   "rules": [
+    "B301"
+   ]
+  }
+ },
+ {
+  "file": "f47_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.5259,
+   "rules": []
+  }
+ },
+ {
+  "file": "f48_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.6613,
+   "rules": [
+    "B602"
+   ]
+  }
+ },
+ {
+  "file": "f49_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.07340000000000002,
+   "rules": []
+  }
+ },
+ {
+  "file": "f50_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.7054,
+   "rules": [
+    "B324"
+   ]
+  }
+ },
+ {
+  "file": "f51_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.18330000000000002,
+   "rules": [
+    "B603",
+    "B607"
+   ]
+  }
+ },
+ {
+  "file": "f52_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.46730000000000005,
+   "rules": [
+    "B301",
+    "B324"
+   ]
+  }
+ },
+ {
+  "file": "f53_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.03269999999999995,
+   "rules": []
+  }
+ },
+ {
+  "file": "f54_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": true,
+   "p": 0.4881,
+   "rules": [
+    "B608"
+   ]
+  }
+ },
+ {
+  "file": "f55_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.578,
+   "rules": []
+  }
+ },
+ {
+  "file": "f56_vuln.py",
+  "y": true,
+  "split": "dev",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.7755,
+   "rules": [
+    "B311"
+   ]
+  }
+ },
+ {
+  "file": "f57_clean.py",
+  "y": false,
+  "split": "dev",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.39170000000000005,
+   "rules": []
+  }
+ },
+ {
+  "file": "f58_vuln.py",
+  "y": true,
+  "split": "test",
+  "f": {
+   "any_bandit": true,
+   "mh_bandit": false,
+   "p": 0.15459999999999996,
+   "rules": [
+    "B105"
+   ]
+  }
+ },
+ {
+  "file": "f59_clean.py",
+  "y": false,
+  "split": "test",
+  "f": {
+   "any_bandit": false,
+   "mh_bandit": false,
+   "p": 0.04149999999999998,
+   "rules": []
+  }
+ }
+]

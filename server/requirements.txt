@@ -1,0 +1,13 @@
+# CodePatcher detection/patch server (versions = the ones the project was tested with)
+fastapi>=0.141
+uvicorn>=0.52
+pydantic>=2.13
+# torch: for a GPU build use the command from https://pytorch.org (tested with 2.6.0 + CUDA 12.4)
+torch>=2.6
+transformers>=5.17
+bandit>=1.9
+semgrep>=1.177
+pyflakes>=4.0
+# LLM clients for /patch. Groq is called through the OpenAI client, so no separate groq package is needed.
+openai>=3.13
+google-genai>=2.23

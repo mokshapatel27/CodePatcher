@@ -1,0 +1,302 @@
+[
+ {
+  "file": "f00_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f01_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f02_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f03_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f04_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f05_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f06_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f07_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f08_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f09_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f10_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f11_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f12_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f13_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f14_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f15_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f16_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f17_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f18_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f19_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f20_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f21_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f22_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f23_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f24_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f25_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f26_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f27_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f28_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f29_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f30_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f31_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f32_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f33_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f34_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f35_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f36_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f37_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f38_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f39_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f40_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f41_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f42_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f43_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f44_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f45_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f46_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f47_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f48_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f49_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f50_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f51_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f52_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f53_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f54_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f55_clean.py",
+  "label": "clean",
+  "split": "test"
+ },
+ {
+  "file": "f56_vuln.py",
+  "label": "vulnerable",
+  "split": "dev"
+ },
+ {
+  "file": "f57_clean.py",
+  "label": "clean",
+  "split": "dev"
+ },
+ {
+  "file": "f58_vuln.py",
+  "label": "vulnerable",
+  "split": "test"
+ },
+ {
+  "file": "f59_clean.py",
+  "label": "clean",
+  "split": "test"
+ }
+]
